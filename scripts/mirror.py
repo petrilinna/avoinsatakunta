@@ -38,6 +38,10 @@ BACKEND = re.compile(r"(?:^|/)(?:wp-admin|wp-json|wp-private|private)(?:/|$)|"
 CSS_URL = re.compile(r"""url\(\s*(?:(["'])(.*?)\1|([^)]*?))\s*\)|@import\s+(["'])(.*?)\4""", re.I)
 MAP_HOST = re.compile(r"maps?\.|arcgis|openstreetmap|kartta|mapbox|paikkatieto|wms|wmts|wfs", re.I)
 FETCHABLE_QUERIES = {"cat", "p", "page_id", "attachment_id", "paged", "ical", "feed"}
+LINK_REPAIRS = {
+    "https://www.avoinsatakunta.fi/kiemi/a%20Simple%20Solution%20for%20Providing%20Building"
+    "%20Data%20to%20Client%20Applications": "https://trepo.tuni.fi/handle/10024/221132",
+}
 VERSION_QUERIES = {"ver", "v", "version"}
 SIZE_LIMIT = 1_000_000_000
 GIT_LIMIT = 100 * 1024**2
@@ -602,6 +606,9 @@ class Mirror:
                 if converted != absolute:
                     return converted
             return value
+        if kind == "link" and normalized in LINK_REPAIRS:
+            self.problems["repaired_external_link"].add((url, LINK_REPAIRS[normalized]))
+            return LINK_REPAIRS[normalized]
         target = self.resolve(normalized)
         if target not in routes and target not in self.oversize:
             bare = urlsplit(target)
@@ -803,7 +810,7 @@ class Mirror:
         missing = [{"url": url, "error": error, "kinds": sorted(self.reasons[url]),
                     "linked_from": sorted(self.references[url])}
                    for url, error in sorted(self.errors.items())
-                   if self.resolve(url) not in routes]
+                   if self.resolve(url) not in routes and url not in LINK_REPAIRS]
         assets = [{
             "url": url, "file": path.as_posix(), "bytes": sizes[path.as_posix()],
             "type": self.results[url][0]["type"], "linked_from": sorted(self.references[url]),
