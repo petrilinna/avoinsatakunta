@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sivua ei löytynyt | Avoin Satakunta</title>
+<main>
+<h1>Sivua ei löytynyt</h1>
+<p><a id="home" href="/">Avoin Satakunta – etusivu</a></p>
+</main>
+<script>
+const siteRoot = location.hostname.endsWith(".github.io") && location.pathname.startsWith("/avoinsatakunta/")
+  ? "/avoinsatakunta/" : "/";
+document.getElementById("home").href = siteRoot;
+const router = document.createElement("script");
+router.src = siteRoot + "_mirror/routes.js";
+router.dataset.root = siteRoot;
+router.dataset.notFound = "true";
+document.head.append(router);
+</script>
+</html>

@@ -1,0 +1,850 @@
+.fm-form-container.fm-theme16 .fm-form .radio-div input[type="radio"], .fm-form-container.fm-theme16 .fm-form
+.checkbox-div input[type="checkbox"]
+{
+visibility: hidden;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-page-and-images .other_input
+{
+max-width: none;
+}.fm-form-container.fm-theme16 .fm-form 
+button, .fm-form-container.fm-theme16 .fm-form
+input, .fm-form-container.fm-theme16 .fm-form
+select, .fm-form-container.fm-theme16 .fm-form
+textarea
+{
+font-size:14px;
+}.fm-form-container.fm-theme16 .fm-form 
+.warning, .fm-form-container.fm-theme16 .fm-form
+.error
+{
+background-color: #FFFFFF;
+border: 1px solid #A6A6A6;
+margin-bottom: 10px;
+color: #A6A6A6;
+padding: 5px;
+}.fm-form-container.fm-theme16 .fm-form 
+.warning *, .fm-form-container.fm-theme16 .fm-form
+.error *
+{
+margin:0;
+}.fm-form-container.fm-theme16 .fm-form 
+.recaptcha_input_area input
+{
+height:initial !important;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-slider-handle {
+	width: 15px;
+	height: 15px;
+	top: -5px;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-slider {
+	height: 6px;
+	background: #fff !important;
+	margin: 7px 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_grading input {
+	width: 100px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-cell input[type="text"] {
+	width: 100px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-cell select {
+	width: 60px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_section .wdform_column:last-child {
+	padding-right: 0px !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_preload {
+	display: none;
+}.fm-form-container.fm-theme16 .fm-form 
+@font-face {
+	font-family: ArTarumianHandes;
+	src: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/css/HANDES.ttf");
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_grading {
+	padding: 3px 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-table {
+	display: table;
+	border-spacing: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-column {
+	text-align: left;
+	display: table-cell;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-cell {
+	text-align: center;
+	display: table-cell;
+	padding: 6px 10px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-head>div {
+	display: table-cell;
+	text-align: center;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-head {
+	display: table-row;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-row0 {
+	background: #DFDFDF;
+	display: table-row;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-matrix-row1 {
+	background: #EDE5DA;
+	display: table-row;
+}.fm-form-container.fm-theme16 .fm-form 
+.selected-text {
+	text-align: left;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-quantity {
+	width: 30px;
+	margin: 2px 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_scale_rating label {
+	vertical-align: middle;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-corner-all {
+	border-radius: 3px;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-widget-content {
+	border: 0px;
+	background: transparent;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-spinner-button:hover{
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-spinner-button:active{
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-spinner-button:focus{
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-slider-handle:hover{
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-slider-handle:active{
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+a.ui-slider-handle:focus{
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+ui-state-hover {
+	background: #B3B3B3 !important;
+	color: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-state-default{
+	border: 1px solid #d3d3d3;
+	background: #DFDDDD;
+	font-weight: normal;
+	color: #555555;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-widget-content .ui-state-default{
+	border: 1px solid #d3d3d3;
+	background: #DFDDDD;
+	font-weight: normal;
+	color: #555555;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-widget-header .ui-state-default {
+	border: 1px solid #d3d3d3;
+	background: #DFDDDD;
+	font-weight: normal;
+	color: #555555;
+}.fm-form-container.fm-theme16 .fm-form 
+.ui-slider-range {
+	background: #E5E5E5 !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_map {
+	border: 6px solid #DCDCDC;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-page-and-images {
+	width: 100%;
+	border: 0px !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.paypal-property {
+	display: inline-block;
+	margin-right: 15px;
+	vertical-align: middle;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-wrap {
+	display: inline-block;
+	vertical-align: middle;
+	width:100%;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-wrap select {
+	position: absolute;
+ z-index:-1;
+ width: 0px !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-imul {
+	display: inline-block;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-imul .sel-selected {
+	cursor: pointer;
+	position: relative;
+	display: inline-block;
+	padding: 2px 0px 2px 2px;
+	font-size: 13px;
+	height: 20px;
+	line-height: 22px;
+	overflow: hidden;
+	background: #fff;
+	border: 1px solid #ccc;
+	background-position: right 2px center;
+	width: 100%;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-imul.act .sel-selected {
+	background: #fff;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-selected .sel-arraw {
+	height: 20px;
+	width: 22px;
+	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/01.png") 50% 50% no-repeat;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	padding: 2px;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-imul:hover .sel-selected .sel-arraw {
+  }.fm-form-container.fm-theme16 .fm-form 
+.sel-imul.act .sel-selected .sel-arraw {
+  }.fm-form-container.fm-theme16 .fm-form 
+.sel-imul .sel-options {
+	background: #fff;
+	border: 1px solid #dbdbdb;
+	border-top: none;
+	position: absolute;
+	width: inherit;
+	display: none;
+	z-index: 10;
+	max-height: 200px;
+	overflow-y: auto;
+	overflow-x: hidden;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-options .sel-option {
+	padding: 3px 4px;
+	font-size: 13px;
+	border: 1px solid #fff;
+	border-right: none;
+	border-left: none;
+	text-align: left;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-options .sel-option:hover {
+	border-color: #dbdbdb;
+	cursor: pointer;
+}.fm-form-container.fm-theme16 .fm-form 
+.sel-options .sel-option.sel-ed {
+	background: #dbdbdb;
+	border-color: #dbdbdb;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type=text] {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type=password] {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type=url] {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type=email] {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+input.text {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+input.title {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+textarea {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+select {
+	margin: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.form-error {
+	border-color: red !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.form-error:focus {
+	border-color: red !important;
+}.fm-form-container.fm-theme16 .fm-form 
+
+.wdform-field {
+	display: table-cell;
+	padding: 5px 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-label-section{
+	text-align: left;
+	display: table-cell;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-element-section {
+	text-align: left;
+	display: table-cell;
+	min-width: 140px;
+}.fm-form-container.fm-theme16 .fm-form 
+.file-upload input {
+	position: absolute;
+	visibility: hidden;
+}.fm-form-container.fm-theme16 .fm-form 
+.file-upload-status {
+	margin-left: 10px;
+	max-width: 200px;
+	font-weight: bold;
+	font-size: 16px;
+	color: #888;
+	background: #fff;
+	position: absolute;
+	border-radius: 4px;
+	height: 24px;
+	border: 1px solid #ccc;
+	padding-left: 5px;
+	padding-right: 5px;
+	white-space: nowrap;
+	overflow: hidden;
+	direction: rtl;
+	padding-top: 3px;
+	margin-top: 2px;
+}.fm-form-container.fm-theme16 .fm-form 
+.file-picker {
+	width: 45px;
+	height: 44px;
+	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/upload.png");
+	display: inline-block;
+}.fm-form-container.fm-theme16 .fm-form 
+div.wdform-page-button {
+	color: #424242;
+	cursor: pointer;
+	display: inline-block;
+	height: 39px;
+	line-height: 35px;
+	padding: 0px 20px;
+	vertical-align: middle;
+	font-weight: 400;
+	font-size: 20px;
+	border: 1px solid #959595;
+	border-radius: 5px;
+}.fm-form-container.fm-theme16 .fm-form 
+div.wdform-page-button:hover {
+color: #fff;
+border: 1px solid #919191;
+background: #7A7A7A ;
+background: -moz-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: -webkit-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: -o-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: -ms-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: linear-gradient(to bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+box-shadow: 0px 0px 5px 0px rgb(221, 221, 221) inset;
+}.fm-form-container.fm-theme16 .fm-form 
+.button-submit {
+	color: #767676 !important;
+	cursor: pointer;
+	display: inline-block;
+	height: 39px;
+	line-height: 32px;
+	padding: 0px 20px 5px;
+	vertical-align: middle;
+	font-weight: 400 !important;
+	font-size: 20px;
+	border: 1px solid #959595;
+	border-radius: 5px;
+	font-family: Segoe UI;
+background:transparent;
+}.fm-form-container.fm-theme16 .fm-form 
+.button-submit:hover {
+color: #fff !important;
+border: 1px solid #919191;
+background: #7A7A7A ;
+background: -moz-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: -webkit-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: -o-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: -ms-linear-gradient(bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+background: linear-gradient(to bottom, #C7C7C7 0%, #A0A0A0 49%, #7A7A7A 84%, #858585 95%);
+box-shadow: 0px 0px 5px 0px rgb(221, 221, 221) inset;
+}.fm-form-container.fm-theme16 .fm-form 
+.button-reset {
+	background: transparent;
+	cursor: pointer;
+	font-size: 18px;
+	min-width: 80px;
+	min-height: 34px;
+	color: #787878;
+	border: 0px;
+	margin: 5px;
+	font-family: Segoe UI;
+	text-decoration: underline;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_page {
+	background: transparent;
+	padding: 15px 15px 15px 50px;
+	border-radius: 0px;
+	font-family: Segoe UI;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_column {
+	border-right: none !important;
+	padding-right: 30px !important;
+	float: left;
+	border-spacing: 2px;
+	border-collapse: separate !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_column>div {
+	border-bottom: 0px solid #E7E7E7;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_column>.wdform_row:last-child {
+	border-bottom: 0px solid #E7E7E7;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-field-section-break {
+	text-align: center;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_section_break2 {
+	margin: 16px 10px 16px 0px;
+	display: inline-block;
+	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/02/bg.png") no-repeat;
+	text-align: left;
+	border-radius: 0px;
+	width: 300px;
+padding: 5px;
+	text-align: center;
+font-size: 16px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_section_break
+{
+margin: 16px 10px 16px 0px;
+text-align: left;
+font-size: 18px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_section {
+	display: table-row
+}.fm-form-container.fm-theme16 .fm-form 
+select {
+	border-radius: 0px;
+	height: 24px;
+	overflow: hidden;
+	padding: 0px;
+border: 1px solid #ccc;
+	outline: none;
+ font-size: 14px;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type="text"]{
+	border-radius: 0px;
+	height: 22px;
+	border: 1px solid #ccc;
+	padding:0 3px !important;
+ font-size: 14px;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type="password"]{
+	border-radius: 0px;
+	height: 22px;
+	border: 1px solid #ccc;
+	padding:0 3px !important;
+ font-size: 14px;
+}.fm-form-container.fm-theme16 .fm-form 
+textarea {
+	border-radius: 0px;
+	height: 22px;
+	border: 1px solid #ccc;
+	padding:0 3px !important;
+ font-size: 14px;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type="text"]:focus {
+	border-color: #B3B3B3;
+	outline: none;
+}.fm-form-container.fm-theme16 .fm-form 
+input[type="password"]:focus {
+	border-color: #B3B3B3;
+	outline: none;
+}.fm-form-container.fm-theme16 .fm-form 
+textarea:focus {
+	border-color: #B3B3B3;
+	outline: none;
+}.fm-form-container.fm-theme16 .fm-form 
+
+.input_deactive {
+	color: #999999;
+	font-style: italic;
+}.fm-form-container.fm-theme16 .fm-form 
+.input_active {
+	color: #000000;
+	font-style: normal;
+}.fm-form-container.fm-theme16 .fm-form 
+.am_pm_select {
+	width: 30px;
+	vertical-align: middle;
+}.fm-form-container.fm-theme16 .fm-form 
+.checkbox-div input[type=checkbox] {
+	position : absolute;
+	z-index: -1;
+}.fm-form-container.fm-theme16 .fm-form 
+.checkbox-div {
+	width: 14px;
+	height: 14px;
+	background: #fff;
+	border: 1px solid #ccc;
+	border-radius: 7px;
+	position: relative;
+	display: inline-block;
+	box-shadow: 0px 3px 8px 1px rgb(213, 213, 213) inset;
+}.fm-form-container.fm-theme16 .fm-form 
+.checkbox-div label {
+	cursor: pointer;
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+	filter: alpha(opacity=0);
+	opacity: 0;
+	content: "";
+	position: absolute;
+	width: 16px;
+	height: 13px;
+	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/02/checkbox.png");
+	border-radius: 0px;
+	top: -3px;
+	left: 2px;
+}.fm-form-container.fm-theme16 .fm-form 
+.checkbox-div label:hover {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=30)";
+	filter: alpha(opacity=30);
+	opacity: 0.3;
+}.fm-form-container.fm-theme16 .fm-form 
+.checkbox-div .wdform-ch-rad-label:hover {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=30)";
+	filter: alpha(opacity=30);
+	opacity: 0.3;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-ch-rad-label:hover + .checkbox-div label {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=30)";
+	filter: alpha(opacity=30);
+	opacity: 0.3;
+}.fm-form-container.fm-theme16 .fm-form 
+.checkbox-div input[type=checkbox]:checked + label {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+	filter: alpha(opacity=100);
+	opacity: 1;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-calendar-button, .fm-form-container.fm-theme16 .fm-form
+.wdform-calendar-button:hover {
+  display:inline-block;
+	background: transparent url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/date.png") no-repeat left 50% !important;
+	border: 0px;
+	color: transparent;
+	width: 20px;
+	height: 24px;
+	position: relative;
+	left: -22px;
+	vertical-align: top;
+	outline: none;
+}.fm-form-container.fm-theme16 .fm-form 
+.radio-div input[type=radio] {
+	position : absolute;
+	z-index: -1;
+}.fm-form-container.fm-theme16 .fm-form 
+.forlabs {
+	float: right;
+	margin-right: 20px;
+}.fm-form-container.fm-theme16 .fm-form 
+.radio-div {
+	width: 14px;
+	height: 14px;
+	background: #fff;
+	border: 1px solid #ccc;
+	border-radius: 7px;
+	position: relative;
+	display: inline-block;
+	box-shadow: 0px 3px 8px 1px rgb(213, 213, 213) inset;
+}.fm-form-container.fm-theme16 .fm-form 
+.radio-div label {
+cursor: pointer;
+-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+filter: alpha(opacity=0);
+opacity: 0;
+content: "";
+position: absolute;
+width: 10px;
+height: 10px;
+background: #63929E ;
+background: -moz-linear-gradient(bottom, #84B8C5 0%, #75A1AC 49%, #63929E 84%, #377483 95%);
+background: -webkit-linear-gradient(bottom, #84B8C5 0%, #75A1AC 49%, #63929E 84%, #377483 95%);
+background: -o-linear-gradient(bottom, #84B8C5 0%, #75A1AC 49%, #63929E 84%, #377483 95%);
+background: -ms-linear-gradient(bottom, #84B8C5 0%, #75A1AC 49%, #63929E 84%, #377483 95%);
+background: linear-gradient(to bottom, #84B8C5 0%, #75A1AC 49%, #63929E 84%, #377483 95%);
+box-shadow: 0px 0px 5px 0px rgb(214, 214, 214) inset;
+border-radius: 7px;
+top: 1px;
+left: 1px;
+border: 1px solid #678B94;
+}.fm-form-container.fm-theme16 .fm-form 
+.radio-div label:hover {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=30)";
+	filter: alpha(opacity=30);
+	opacity: 0.5;
+}.fm-form-container.fm-theme16 .fm-form 
+.radio-div .wdform-ch-rad-label:hover {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=30)";
+	filter: alpha(opacity=30);
+	opacity: 0.5;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-ch-rad-label:hover + .radio-div label {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=30)";
+	filter: alpha(opacity=30);
+	opacity: 0.5;
+}.fm-form-container.fm-theme16 .fm-form 
+.radio-div input[type=radio]:checked + label {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+	filter: alpha(opacity=100);
+	opacity: 1;
+}.fm-form-container.fm-theme16 .fm-form 
+.if-ie-div-label {
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)" !important;
+	filter: alpha(opacity=100) !important;
+	opacity: 1 !important;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-ch-rad-label {
+	display: inline;
+	margin: -4px 5px 5px 5px;
+	float: left;
+	color: #000;
+	cursor: pointer
+}.fm-form-container.fm-theme16 .fm-form 
+textarea {
+	padding-top: 5px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-date {
+  display:inline-block;
+	width: 105px
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_footer {
+	padding-top: 5px;
+	margin-top: 15px;
+}.fm-form-container.fm-theme16 .fm-form 
+.page-numbers {
+	vertical-align: middle;
+}.fm-form-container.fm-theme16 .fm-form 
+.time_box {
+	text-align: right;
+	width: 30px;
+	vertical-align: middle
+}.fm-form-container.fm-theme16 .fm-form 
+.mini_label {
+	font-size: 10px;
+	font-family: "Lucida Grande", Tahoma, Arial, Verdana, sans-serif;
+	color: #000;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-label {
+	border: none;
+	color: #000;
+	vertical-align: top;
+	line-height: 17px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_colon {
+	color: #000
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_separator {
+	font-style: bold;
+	vertical-align: middle;
+	color: #000;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_line {
+	color: #000
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform-required {
+	border: none;
+	color: red;
+	vertical-align: top;
+}.fm-form-container.fm-theme16 .fm-form 
+.captcha_img {
+	border-width: 0px;
+	margin: 0px;
+	padding: 0px;
+	cursor: pointer;
+}.fm-form-container.fm-theme16 .fm-form 
+.captcha_refresh {
+	width: 30px;
+	height: 30px;
+	border-width: 0px;
+	margin: 0px;
+	padding: 0px;
+	vertical-align: middle;
+	cursor: pointer;
+	background-image: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/refresh_black.png");
+}.fm-form-container.fm-theme16 .fm-form 
+.captcha_input {
+	height: 20px;
+	border-width: 1px;
+	margin: 0px;
+	padding: 0px;
+	vertical-align: middle;
+}.fm-form-container.fm-theme16 .fm-form 
+.file_upload {
+	border: 0px solid white;
+	border-radius: 0px;
+	margin: 0px;
+	padding: 0px;
+	color: black;
+	background-color: white;
+}.fm-form-container.fm-theme16 .fm-form 
+.page_deactive {
+	font-size: 12px;
+ color: #ffffff;
+	cursor: pointer;
+	display: inline-block;
+	height: 20px;
+	text-align: center;
+	vertical-align: bottom;
+	padding: 5px 20px 0px 20px;
+	font-weight: bold;
+	background-color: #C0C0C0;
+	margin-left: 1px;
+}.fm-form-container.fm-theme16 .fm-form 
+.page_active {
+	color: #fff;
+	cursor: pointer;
+	background-color: #A8A8A8;
+	display: inline-block;
+	vertical-align: bottom;
+	height: 25px;
+	text-align: center;
+	font-size: 16px;
+	padding: 5px 20px 0px 20px;
+	margin-left: 1px;
+}.fm-form-container.fm-theme16 .fm-form 
+.page_percentage_active {
+	padding: 0px;
+	margin: 0px;
+	border-spacing: 0px;
+	height: 23px;
+	line-height: 23px;
+	font-size: 15px;
+	float: left;
+	text-align: right !important;
+	z-index: 1;
+	position: relative;
+	background: #678B94;
+	vertical-align: middle;
+	font-family: ArTarumianHandes;
+}.fm-form-container.fm-theme16 .fm-form 
+.page_percentage_deactive {
+	height: 23px;
+	line-height: 23px;
+	background-color: #88B4BD;
+	text-align: left !important;
+	margin-bottom: 1px;
+}.fm-form-container.fm-theme16 .fm-form 
+.page_numbers {
+	font-size: 14px;
+	color: #000;
+}.fm-form-container.fm-theme16 .fm-form 
+.phone_area_code {
+	width: 50px;
+}.fm-form-container.fm-theme16 .fm-form 
+.phone_number {
+	width: 100px;
+}.fm-form-container.fm-theme16 .fm-form 
+button {
+	cursor: pointer;
+}.fm-form-container.fm-theme16 .fm-form 
+.other_input {
+	border-radius: 0px;
+	border-width: 1px;
+	height: 16px;
+	font-size: 12px;
+	padding: 1px;
+	margin: 1px;
+	margin-left: 25px;
+	z-index: 100;
+	position: absolute;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_page_navigation {
+	text-align: right !important;
+	margin-bottom: 0px;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_percentage_text {
+	margin: 3px 5px 3px 9px;
+	color: #FFFFFF;
+	font-weight: bold;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_percentage_title {
+	color: #000000;
+	font-style: italic;
+	margin: 0px 0px 0px 40px;
+	display: inline-block;
+	line-height: 20px;
+	height: 20px;
+	vertical-align: middle;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_percentage_arrow {
+	display: inline-block;
+	width: 20px;
+	height: 23px;
+	background-color: #678B94;
+	position: relative;
+	left: -14px;
+	z-index: 0;
+	vertical-align: middle;
+	-moz-transform: scale(1) rotate(0deg) translateX(0px) translateY(0px) skewX(-25deg) skewY(0deg);
+	-webkit-transform: scale(1) rotate(0deg) translateX(0px) translateY(0px) skewX(-25deg) skewY(0deg);
+	-o-transform: scale(1) rotate(0deg) translateX(0px) translateY(0px) skewX(-25deg) skewY(0deg);
+	-ms-transform: scale(1) rotate(0deg) translateX(0px) translateY(0px) skewX(-25deg) skewY(0deg);
+	transform: scale(1) rotate(0deg) translateX(0px) translateY(0px) skewX(-25deg) skewY(0deg);
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_button button {
+	background: #0E4D92;
+	cursor: pointer;
+	font-size: 17px;
+	border-radius: 4px;
+	min-width: 80px;
+	min-height: 27px;
+	color: #fff;
+	border: 2px solid #0E3F77;
+	margin: 5px;
+	box-shadow: 0px 0px 2px #c9c9c9;
+	font-family: Segoe UI;
+}.fm-form-container.fm-theme16 .fm-form 
+.wdform_button button:active {
+	border: 2px solid #0B2D52;
+	background: #0E3F77;
+}.fm-form-container.fm-theme16 .fm-form 
+        .checkbox-div label span {
+          border: 1px solid #868686  !important;
+          display: inline-block;
+          height: 16px;
+          width: 16px;
+        }.fm-form-container.fm-theme16 .fm-form 
+        .radio-div label span {
+          border: 1px solid #868686  !important;
+          border-radius: 100%;
+          display: inline-block;
+          height: 16px;
+          width: 16px;
+        }.fm-form-container.fm-theme16 .fm-form 
+        .checkbox-div input[type='checkbox']:checked + label span:after {
+          content: '';
+          width: 16px;
+          height: 16px;
+          background:transparent url("../../../plugins/form-maker/images/themes/checkboxes/1.png") no-repeat;
+          background-size: 100%;
+          border-radius: 0px;
+          margin: 0px;
+          display: block;
+        }.fm-form-container.fm-theme16 .fm-form 
+        .radio-div input[type='radio']:checked + label span:after {
+          content: '';
+          width: 6px;
+          height: 6px;
+          background: #777777;
+          border-radius: 10px;
+          margin: 5px;
+          display: block;
+        }.fm-form-container.fm-theme16 .fm-form 
+        .checkbox-div, .fm-form-container.fm-theme16 .fm-form .radio-div {
+          border: none;
+          box-shadow: none;
+          height: 17px;
+          background: none;
+        }.fm-form-container.fm-theme16 .fm-form 
+        .checkbox-div label, .fm-form-container.fm-theme16 .fm-form .radio-div label, .fm-form-container.fm-theme16 .fm-form .checkbox-div label:hover, .fm-form-container.fm-theme16 .fm-form .radio-div label:hover {
+          opacity: 1;
+          background: none;
+          border: none;
+          min-width: 140px;
+          line-height: 13px;
+        }.fm-form-container.fm-theme16 .fm-form 

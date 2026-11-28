@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haku | Avoin Satakunta</title>
+<style>
+body { font: 1rem/1.55 system-ui, sans-serif; margin: 2rem auto; padding: 0 1rem; max-width: 48rem; }
+a { color: #9e3917; }
+form { display: flex; gap: .5rem; flex-wrap: wrap; }
+input, button { font: inherit; padding: .4rem .65rem; max-width: 100%; }
+input { flex: 1 0 12rem; }
+li { margin-bottom: 1rem; }
+li p { margin: .2rem 0; overflow-wrap: anywhere; }
+</style>
+<main>
+<a href="../">Avoin Satakunta</a>
+<h1>Haku</h1>
+<form method="get">
+  <label for="query">Hae sivustolta</label>
+  <input type="search" id="query" name="s" required>
+  <button type="submit">Hae</button>
+</form>
+<p id="status" role="status"></p>
+<ol id="results"></ol>
+<noscript>Haku tarvitsee JavaScriptin.</noscript>
+</main>
+<script src="search.js" defer></script>
+</html>

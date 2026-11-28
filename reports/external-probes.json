@@ -1,0 +1,163 @@
+[
+  {
+    "url": "https://messis.fi/e/?scope=12-months&town=Pori",
+    "embed": true,
+    "final": "https://www.messis.fi/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "https://peltodata.fi/?lang=en&uuid=50ed72c4-0804-4ab8-8f8f-1041b3dd036e",
+    "embed": true,
+    "final": "https://peltodata.fi/?lang=en&uuid=50ed72c4-0804-4ab8-8f8f-1041b3dd036e",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "https://www.google.com/maps/embed/v1/place?q=pori%2C%20finland",
+    "embed": true,
+    "final": "https://www.google.com/maps/embed/v1/place?q=pori%2C%20finland",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "frame_options": null,
+    "frame_ancestors": null,
+    "source_url_key_removed": true
+  },
+  {
+    "url": "https://www.weatherlink.com/embeddablePage/show/3a842cc256044b6da792a43cbc1f29f4/wide",
+    "embed": true,
+    "final": "https://www.weatherlink.com/embeddablePage/show/3a842cc256044b6da792a43cbc1f29f4/wide",
+    "status": 200,
+    "content_type": "text/html",
+    "frame_options": "go for it",
+    "frame_ancestors": null
+  },
+  {
+    "url": "https://www.webropolsurveys.com/S/0E1C13184C206685.par",
+    "embed": true,
+    "final": "https://new.webropolsurveys.com/Account/Login?ReturnUrl=%2FError%2FNotFound%3F404%3Bhttps%3A%2F%2Fnew.webropolsurveys.com%3A443%2FS%2F0E1C13184C206685.par",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "frame_options": "SAMEORIGIN",
+    "frame_ancestors": "frame-ancestors 'self' *"
+  },
+  {
+    "url": "https://www.youtube.com/embed/-4LM8nARdJs",
+    "embed": true,
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "http://kartta.hel.fi/avoindata/",
+    "embed": false,
+    "final": "https://kartta.hel.fi/avoindata/",
+    "status": 200,
+    "content_type": "text/html",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "http://kartta.metla.fi/",
+    "embed": false,
+    "status": 403,
+    "error": "Forbidden"
+  },
+  {
+    "url": "http://openweathermap.org/",
+    "embed": false,
+    "final": "https://openweathermap.org/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "http://paikkatietokeskus.lounaispaikka.fi/fi/aineistot/",
+    "embed": false,
+    "status": 403,
+    "error": "Forbidden"
+  },
+  {
+    "url": "http://palvelukartta.pori.fi/",
+    "embed": false,
+    "final": "https://experience.arcgis.com/experience/3c50dc780de64086981597a06f40f66e",
+    "status": 200,
+    "content_type": "text/html",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "http://pori.maps.arcgis.com/apps/CEWebViewer/viewer.html?3dWebScene=3f4f47a4251242bb87109e8c43cd3028",
+    "embed": false,
+    "final": "https://doc.esri.com/en/arcgis-online/latest/reference/cityengine-web-viewer-app-retirement.html?3dWebScene=3f4f47a4251242bb87109e8c43cd3028",
+    "status": 200,
+    "content_type": "text/html",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "http://wiki.openstreetmap.org/wiki/API",
+    "embed": false,
+    "final": "https://wiki.openstreetmap.org/wiki/API",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "http://www.karttaselain.fi/",
+    "embed": false,
+    "final": "https://www.karttaselain.fi/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "frame_options": "SAMEORIGIN",
+    "frame_ancestors": "frame-ancestors 'self'"
+  },
+  {
+    "url": "http://www.openstreetmap.org",
+    "embed": false,
+    "final": "https://www.openstreetmap.org/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "frame_options": "SAMEORIGIN",
+    "frame_ancestors": "frame-ancestors 'self'"
+  },
+  {
+    "url": "http://www.paikkatietohakemisto.fi/geonetwork/srv/fi/main.home",
+    "embed": false,
+    "final": "https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/catalog.signin?node=srv&failure=true",
+    "status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "frame_options": "SAMEORIGIN",
+    "frame_ancestors": "frame-ancestors 'self'"
+  },
+  {
+    "url": "http://www.paikkatietoikkuna.fi",
+    "embed": false,
+    "final": "https://www.paikkatietoikkuna.fi/",
+    "status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "frame_options": null,
+    "frame_ancestors": null
+  },
+  {
+    "url": "https://maps.google.fi/maps?q=http://liikenne.seuranta.org/index.kml",
+    "embed": false,
+    "final": "https://www.google.fi/maps?q=http://liikenne.seuranta.org/index.kml",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "frame_options": "SAMEORIGIN",
+    "frame_ancestors": null
+  },
+  {
+    "url": "https://www.google.com/maps?q=pori%2C+finland&output=embed",
+    "embed": true,
+    "status": 200,
+    "content_type": "text/html",
+    "frame_options": null,
+    "pori_in_response": true
+  }
+]
