@@ -1,26 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
-	xmlns:content="http://purl.org/rss/1.0/modules/content/"
-	xmlns:dc="http://purl.org/dc/elements/1.1/"
-	xmlns:atom="http://www.w3.org/2005/Atom"
-	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
-	
-	>
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
 <channel>
 	<title>
 	Sivuston Avoin Satakunta kommentit	</title>
-	<atom:link href="https://www.avoinsatakunta.fi/comments/feed/" rel="self" type="application/rss+xml" />
-	<link>https://www.avoinsatakunta.fi</link>
-	<description>Sivusto avoimuutta edist&#228;ville hankkeille Satakunnassa</description>
+	<atom:link href="https://petrilinna.github.io/avoinsatakunta/comments/feed/" rel="self" type="application/rss+xml"/>
+	<link>https://petrilinna.github.io/avoinsatakunta/</link>
+	<description>Sivusto avoimuutta edistäville hankkeille Satakunnassa</description>
 	<lastBuildDate>Sun, 15 Nov 2026 17:02:36 +0000</lastBuildDate>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.5</generator>
 	<item>
 		<title>
 		dekn on kommentoinut artikkelia Avaras-projekti		</title>
-		<link>https://www.avoinsatakunta.fi/avaras-projekti/#comment-25</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/avaras-projekti/#comment-25</link>
 
 		<dc:creator><![CDATA[dekn]]></dc:creator>
 		<pubDate>Sun, 15 Nov 2026 17:02:36 +0000</pubDate>
@@ -37,7 +31,7 @@ Hieno ja selkeä kirjoitus aiheesta avaras projekti. Käytännönläheinen ote t
 		<item>
 		<title>
 		ไซด์ไลน์ on kommentoinut artikkelia Avaras-projekti		</title>
-		<link>https://www.avoinsatakunta.fi/avaras-projekti/#comment-24</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/avaras-projekti/#comment-24</link>
 
 		<dc:creator><![CDATA[ไซด์ไลน์]]></dc:creator>
 		<pubDate>Tue, 10 Nov 2026 16:41:08 +0000</pubDate>
@@ -54,7 +48,7 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin ไซ�
 		<item>
 		<title>
 		sideline-hub.com on kommentoinut artikkelia Avaras-projekti		</title>
-		<link>https://www.avoinsatakunta.fi/avaras-projekti/#comment-23</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/avaras-projekti/#comment-23</link>
 
 		<dc:creator><![CDATA[sideline-hub.com]]></dc:creator>
 		<pubDate>Tue, 10 Nov 2026 16:36:35 +0000</pubDate>
@@ -71,7 +65,7 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin sidelin
 		<item>
 		<title>
 		ฟังเรื่องผี (Ghosttell) on kommentoinut artikkelia Avaras-projekti		</title>
-		<link>https://www.avoinsatakunta.fi/avaras-projekti/#comment-22</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/avaras-projekti/#comment-22</link>
 
 		<dc:creator><![CDATA[ฟังเรื่องผี (Ghosttell)]]></dc:creator>
 		<pubDate>Mon, 09 Nov 2026 18:34:12 +0000</pubDate>
@@ -88,21 +82,21 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin ฟั�
 		<item>
 		<title>
 		AvoinHäme On The Road: Mikkeli, Turku ja Pori - AvoinHäme on kommentoinut artikkelia Avaras-projekti		</title>
-		<link>https://www.avoinsatakunta.fi/avaras-projekti/#comment-21</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/avaras-projekti/#comment-21</link>
 
 		<dc:creator><![CDATA[AvoinHäme On The Road: Mikkeli, Turku ja Pori - AvoinHäme]]></dc:creator>
 		<pubDate>Wed, 14 Feb 2018 07:28:34 +0000</pubDate>
 		<guid isPermaLink="false">http://otula.pori.tut.fi:44445/avaras/?page_id=18#comment-21</guid>
 
 					<description><![CDATA[[&#8230;] oli Petri Linnan kanssa joka oli ollut alusta asti mukana Avaras-hankkeessa (2013-2014), jossa on kehitetty avoimen datan aktiviteetteja Satakunnassa. Nyt päättymässä on [&#8230;]]]></description>
-			<content:encoded><![CDATA[<p>[&#8230;] oli Petri Linnan kanssa joka oli ollut alusta asti mukana Avaras-hankkeessa (2013-2014), jossa on kehitetty avoimen datan aktiviteetteja Satakunnassa. Nyt päättymässä on [&#8230;]</p>
+			<content:encoded><![CDATA[<p>[…] oli Petri Linnan kanssa joka oli ollut alusta asti mukana Avaras-hankkeessa (2013-2014), jossa on kehitetty avoimen datan aktiviteetteja Satakunnassa. Nyt päättymässä on […]</p>
 ]]></content:encoded>
 		
 			</item>
 		<item>
 		<title>
-		Petri Linna on kommentoinut artikkelia Smart City Pori &#8211; Tulosta tapahtumilla 26.5.2016		</title>
-		<link>https://www.avoinsatakunta.fi/tulosta-tapahtumilla/#comment-5</link>
+		Petri Linna on kommentoinut artikkelia Smart City Pori – Tulosta tapahtumilla 26.5.2016		</title>
+		<link>https://petrilinna.github.io/avoinsatakunta/tulosta-tapahtumilla/#comment-5</link>
 
 		<dc:creator><![CDATA[Petri Linna]]></dc:creator>
 		<pubDate>Thu, 28 Apr 2016 11:27:16 +0000</pubDate>
@@ -115,8 +109,8 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin ฟั�
 			</item>
 		<item>
 		<title>
-		Nimetön on kommentoinut artikkelia Smart City Pori &#8211; Tulosta tapahtumilla 26.5.2016		</title>
-		<link>https://www.avoinsatakunta.fi/tulosta-tapahtumilla/#comment-4</link>
+		Nimetön on kommentoinut artikkelia Smart City Pori – Tulosta tapahtumilla 26.5.2016		</title>
+		<link>https://petrilinna.github.io/avoinsatakunta/tulosta-tapahtumilla/#comment-4</link>
 
 		<dc:creator><![CDATA[Nimetön]]></dc:creator>
 		<pubDate>Thu, 28 Apr 2016 11:08:26 +0000</pubDate>
@@ -130,7 +124,7 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin ฟั�
 		<item>
 		<title>
 		Timo Mäkinen on kommentoinut artikkelia Analyysi avoimen datan innovaatiokilpailun tunnustusta saaneista kilpailutöistä		</title>
-		<link>https://www.avoinsatakunta.fi/sisalto-a4fr/#comment-2</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/sisalto-a4fr/#comment-2</link>
 
 		<dc:creator><![CDATA[Timo Mäkinen]]></dc:creator>
 		<pubDate>Fri, 29 Aug 2014 12:35:54 +0000</pubDate>
@@ -145,17 +139,17 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin ฟั�
 ( &lt;a href=&quot;?p=599&quot; rel=&quot;nofollow&quot;&gt;Avaras-projektin intressiryhmän kokous 3, 6.6.2014&lt;/a&gt; )
 ]]></description>
 			<content:encoded><![CDATA[<p>Raporttiin liittyvät esitykset</p>
-<p><a href="wp-content/uploads/2014/02/avaras-ir02-140227-anna.pdf" target="_blank" rel="nofollow">Avoimen datan innovaatiokilpailun kilpailutöissä käytetyt tietovarannot</a><br />
-( <a href="?p=399" rel="nofollow">Avaras-projektin intressiryhmän kokous 2, 27.2.2014</a> )</p>
-<p><a href="wp-content/uploads/2014/05/avaras-ir03-140606-anna.pdf" target="_blank" rel="nofollow">Avoimen data käyttökohteet ja tekniset ratkaisut – lahtökohtana avoimen datan innovaatiokilpailun kilpailutyöt</a><br />
-( <a href="?p=599" rel="nofollow">Avaras-projektin intressiryhmän kokous 3, 6.6.2014</a> )</p>
+<p><a href="https://petrilinna.github.io/avoinsatakunta/wp-content/uploads/2014/02/avaras-ir02-140227-anna.pdf" target="_blank" rel="nofollow">Avoimen datan innovaatiokilpailun kilpailutöissä käytetyt tietovarannot</a><br>
+( <a href="https://petrilinna.github.io/avoinsatakunta/comments/feed/index.xml?p=399" rel="nofollow">Avaras-projektin intressiryhmän kokous 2, 27.2.2014</a> )</p>
+<p><a href="https://petrilinna.github.io/avoinsatakunta/wp-content/uploads/2014/05/avaras-ir03-140606-anna.pdf" target="_blank" rel="nofollow">Avoimen data käyttökohteet ja tekniset ratkaisut – lahtökohtana avoimen datan innovaatiokilpailun kilpailutyöt</a><br>
+( <a href="https://petrilinna.github.io/avoinsatakunta/comments/feed/index.xml?p=599" rel="nofollow">Avaras-projektin intressiryhmän kokous 3, 6.6.2014</a> )</p>
 ]]></content:encoded>
 		
 			</item>
 		<item>
 		<title>
 		Timo Mäkinen on kommentoinut artikkelia 5 Yhteenveto		</title>
-		<link>https://www.avoinsatakunta.fi/5-yhteenveto-a4fr/#comment-3</link>
+		<link>https://petrilinna.github.io/avoinsatakunta/5-yhteenveto-a4fr/#comment-3</link>
 
 		<dc:creator><![CDATA[Timo Mäkinen]]></dc:creator>
 		<pubDate>Fri, 22 Aug 2014 14:52:40 +0000</pubDate>
@@ -198,7 +192,7 @@ Kiitos hyvästä ja selkeästä kirjoituksesta! Ystävällisin terveisin ฟั�
 <li><a href="http://nikemsiapi.nikebetterworld.com/" target="_blank" rel="nofollow">Nike MSI API</a></li>
 <li><a href="http://developer.ean.com/" target="_blank" rel="nofollow">EAN Developer Hub (Expedia)</a></li>
 <li><a href="http://developer.espn.com/" target="_blank" rel="nofollow">ESPN Developer Center</a></li>
-<li><a href="https://developer.axabanque.fr/api/index.html" target="_blank" rel="nofollow">AXA Banque&#8217;s API</a></li>
+<li><a href="https://developer.axabanque.fr/api/index.html" target="_blank" rel="nofollow">AXA Banque’s API</a></li>
 <li><a href="https://developer.bestbuy.com/" target="_blank" rel="nofollow">Best Buy Developer</a></li>
 </ul>
 <p>(Ilmeisesti <a href="https://secure.techfortesco.com/tescoapiweb/secretlogin.aspx" target="_blank" rel="nofollow">Tesco API</a> ei ole enää yleisesti käytettävissä.)</p>

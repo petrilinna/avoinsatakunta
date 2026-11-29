@@ -1,0 +1,157 @@
+{
+  "bytes": 630468583,
+  "files": 2172,
+  "pages_limit": 1000000000,
+  "git_file_limit": 104857600,
+  "over_git_limit": [],
+  "largest": [
+    {
+      "file": "wp-content/uploads/2018/04/Pori-Jazz-yritysyhteistyö.pdf",
+      "bytes": 23818905
+    },
+    {
+      "file": "wp-content/uploads/2025/01/VL-Aittaluoto-kuvakooste.png",
+      "bytes": 20928584
+    },
+    {
+      "file": "wp-content/uploads/2024/01/TemoTero_A3-Juliste_FINAL.pdf",
+      "bytes": 16489914
+    },
+    {
+      "file": "wp-content/uploads/2026/02/TAU-temotero-rastin-pitsaus.mp4",
+      "bytes": 15401469
+    },
+    {
+      "file": "wp-content/uploads/2025/05/DIGI2_Teknologiakatsaus-18.pdf",
+      "bytes": 12227278
+    },
+    {
+      "file": "wp-content/uploads/2024/01/DIGI2_Teknologiakatsaus_v0.14-2024-01-18.pdf",
+      "bytes": 11433674
+    },
+    {
+      "file": "wp-content/uploads/2025/10/SaMBaPaja-20250904-JM.pdf",
+      "bytes": 11277994
+    },
+    {
+      "file": "wp-content/uploads/2024/12/DKS-2024-Sitowise_Pori-digitwin-pdf.pdf",
+      "bytes": 10714293
+    },
+    {
+      "file": "wp-content/uploads/2022/10/PMLT-_-Olosuhdemittausten-raportti-2022-09-27.pdf",
+      "bytes": 7646405
+    },
+    {
+      "file": "wp-content/uploads/2023/09/KAMU-TKI-sivuston-esittelya-video-avatarilla-versio2.mp4",
+      "bytes": 7390152
+    },
+    {
+      "file": "wp-content/uploads/2019/04/20190430_095323.jpg",
+      "bytes": 7329114
+    },
+    {
+      "file": "wp-content/uploads/2023/01/Olosuhdemittausten-raportti-julkaisuversio-2023-01-30.pdf",
+      "bytes": 7171846
+    },
+    {
+      "file": "wp-content/uploads/2016/11/Sunsää-Sää-synnyttää-kysynnän.pdf",
+      "bytes": 7090089
+    },
+    {
+      "file": "wp-content/uploads/2025/11/DIGI2-A3-juliste_generaattorilla_2025-11-12.pdf",
+      "bytes": 7008463
+    },
+    {
+      "file": "wp-content/uploads/2022/10/Kotitalouden-energiailta-julkaisuversio-2022-10-21.pdf",
+      "bytes": 6355304
+    }
+  ],
+  "counts_by_type": {
+    "": 2,
+    ".css": 20,
+    ".gif": 9,
+    ".html": 1087,
+    ".jpeg": 16,
+    ".jpg": 439,
+    ".js": 15,
+    ".json": 1,
+    ".mp4": 2,
+    ".pdf": 175,
+    ".png": 316,
+    ".svg": 18,
+    ".ttf": 1,
+    ".txt": 1,
+    ".webp": 6,
+    ".woff": 9,
+    ".woff2": 52,
+    ".xml": 3
+  },
+  "directories": {
+    "wp-content/uploads": 941,
+    "wp-content/themes": 0,
+    "wp-content/plugins": 56,
+    "wp-includes": 9,
+    "wp-admin": 0,
+    "wp-json": 0,
+    "assets": 69
+  },
+  "identical": [
+    {
+      "bytes": 91177,
+      "sha256": "3c32addc7ccc35781cb72180d9269ed4fbbf42e83c4b38f6b93d213014977187",
+      "paths": [
+        "wp-content/uploads/2019/05/Uuden_Tampereen_yliopiston_logo.png",
+        "wp-content/uploads/2020/02/Tampereen-yliopisto.png"
+      ]
+    },
+    {
+      "bytes": 29941,
+      "sha256": "c70645d2e2416c42b59d35b688e613a6001919863a168f89ec869b0e3cfa40c2",
+      "paths": [
+        "wp-content/uploads/2015/11/eu-vipuvoimaa-2014_2020.png",
+        "wp-content/uploads/2020/02/VipuvoimaaEU_2014_2020_rgb.png"
+      ]
+    },
+    {
+      "bytes": 10710,
+      "sha256": "cfc51e5b8b4824c02115f182e87e72800702e58b8bf6daa82bee58e9a025164e",
+      "paths": [
+        "wp-content/uploads/2019/05/EU_EAKR_FI_vertical_20mm_rgb.png",
+        "wp-content/uploads/2020/02/EU_EAKR_FI_vertical_20mm_rgb-1.png"
+      ]
+    },
+    {
+      "bytes": 916,
+      "sha256": "259feab5acef00ed8d670dca4bc902525f83d507e72bc606c5836096511b1f72",
+      "paths": [
+        "assets/twentythirteen/fonts/source-sans-pro/source-sans-pro-cyrillic-300-italic.woff2",
+        "assets/twentythirteen/fonts/source-sans-pro/source-sans-pro-greek-ext-300-italic.woff2"
+      ]
+    },
+    {
+      "bytes": 908,
+      "sha256": "b7674ffe62f13700e8703f499d25614d273a26874fc1c5ae4a3dbc5f6296c7bc",
+      "paths": [
+        "assets/twentythirteen/fonts/source-sans-pro/source-sans-pro-cyrillic-400-italic.woff2",
+        "assets/twentythirteen/fonts/source-sans-pro/source-sans-pro-greek-ext-400-italic.woff2"
+      ]
+    },
+    {
+      "bytes": 888,
+      "sha256": "abd2ad82006a2447aa89bc49edda5482a9bc645e9f0b24cbe7712d04ae75e696",
+      "paths": [
+        "assets/twentythirteen/fonts/source-sans-pro/source-sans-pro-cyrillic-700-italic.woff2",
+        "assets/twentythirteen/fonts/source-sans-pro/source-sans-pro-greek-ext-700-italic.woff2"
+      ]
+    },
+    {
+      "bytes": 186,
+      "sha256": "0dde6cbaad4fa325e37f804afba88e69b6502de0744cb1e07e7e9cff0f6a492c",
+      "paths": [
+        "comments/feed/index.html",
+        "feed/index.html"
+      ]
+    }
+  ],
+  "missing_local_assets": []
+}

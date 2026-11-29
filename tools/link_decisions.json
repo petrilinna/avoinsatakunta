@@ -1,0 +1,1278 @@
+{
+  "http://api.kirjastot.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://api.kirjastot.fi/"
+  },
+  "http://apps.ecmwf.int/datasets/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://apps.ecmwf.int:443/datasets/"
+  },
+  "http://avoinsuomi2014.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.avoinsuomi2014.fi/"
+  },
+  "http://basex.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://basex.org/"
+  },
+  "http://ceur-ws.org/Vol-2217/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://ceur-ws.org/Vol-2217/"
+  },
+  "http://ceur-ws.org/Vol-2217/paper-gro.pdf": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://ceur-ws.org/Vol-2217/paper-gro.pdf"
+  },
+  "http://cloudnsci.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://cloudnsci.fi/"
+  },
+  "http://codeweek.eu/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://codeweek.eu/"
+  },
+  "http://creativecommons.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://creativecommons.fi/"
+  },
+  "http://creativecommons.fi/2014/04/cc-4-0-lisenssien-suomennoksen-julkinen-kommentointi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://creativecommons.fi/2014/04/cc-4-0-lisenssien-suomennoksen-julkinen-kommentointi/"
+  },
+  "http://creativecommons.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://creativecommons.org/"
+  },
+  "http://data.gov.uk/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.data.gov.uk/"
+  },
+  "http://data.london.gov.uk/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://data.london.gov.uk/"
+  },
+  "http://datajournalismi.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://datajournalismi.fi/"
+  },
+  "http://docs.oracle.com/javase/tutorial/java/annotations/index.html": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://docs.oracle.com/javase/tutorial/java/annotations/index.html"
+  },
+  "http://duunitori.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://duunitori.fi/"
+  },
+  "http://en.wikipedia.org/wiki/CSS3": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/CSS3"
+  },
+  "http://en.wikipedia.org/wiki/Data_scraping": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Data_scraping"
+  },
+  "http://en.wikipedia.org/wiki/GeoRSS": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/GeoRSS"
+  },
+  "http://en.wikipedia.org/wiki/Hackathon": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Hackathon"
+  },
+  "http://en.wikipedia.org/wiki/Heatmap": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Heatmap"
+  },
+  "http://en.wikipedia.org/wiki/JSONP": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/JSONP"
+  },
+  "http://en.wikipedia.org/wiki/KML": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/KML"
+  },
+  "http://en.wikipedia.org/wiki/Network_socket": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Network_socket"
+  },
+  "http://en.wikipedia.org/wiki/Responsive_web_design": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Responsive_web_design"
+  },
+  "http://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information"
+  },
+  "http://en.wikipedia.org/wiki/SpatiaLite": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/SpatiaLite"
+  },
+  "http://en.wikipedia.org/wiki/Web_Feature_Service": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Web_Feature_Service"
+  },
+  "http://en.wikipedia.org/wiki/Web_Map_Service": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Web_Map_Service"
+  },
+  "http://en.wikipedia.org/wiki/Web_Map_Tile_Service": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://en.wikipedia.org/wiki/Web_Map_Tile_Service"
+  },
+  "http://fancybox.net/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fancybox.net/"
+  },
+  "http://fi.wikipedia.org/wiki/API": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/API"
+  },
+  "http://fi.wikipedia.org/wiki/Ajax_%28ohjelmointi%29": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Ajax_%28ohjelmointi%29"
+  },
+  "http://fi.wikipedia.org/wiki/Android": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Android"
+  },
+  "http://fi.wikipedia.org/wiki/Animaatio": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Animaatio"
+  },
+  "http://fi.wikipedia.org/wiki/Atom": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Atom"
+  },
+  "http://fi.wikipedia.org/wiki/Avoin_tieto": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Avoin_tieto"
+  },
+  "http://fi.wikipedia.org/wiki/CSS": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/CSS"
+  },
+  "http://fi.wikipedia.org/wiki/DOM": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/DOM"
+  },
+  "http://fi.wikipedia.org/wiki/Document_Object_Model": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Document_Object_Model"
+  },
+  "http://fi.wikipedia.org/wiki/GIF": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/GIF"
+  },
+  "http://fi.wikipedia.org/wiki/HTML": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/HTML"
+  },
+  "http://fi.wikipedia.org/wiki/HTML5": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/HTML5"
+  },
+  "http://fi.wikipedia.org/wiki/HTTP": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/HTTP"
+  },
+  "http://fi.wikipedia.org/wiki/IOS": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/IOS"
+  },
+  "http://fi.wikipedia.org/wiki/IP-osoite": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/IP-osoite"
+  },
+  "http://fi.wikipedia.org/wiki/JPG": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/JPG"
+  },
+  "http://fi.wikipedia.org/wiki/JQuery": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/JQuery"
+  },
+  "http://fi.wikipedia.org/wiki/JSON": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/JSON"
+  },
+  "http://fi.wikipedia.org/wiki/JavaScript": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/JavaScript"
+  },
+  "http://fi.wikipedia.org/wiki/Javascript": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Javascript"
+  },
+  "http://fi.wikipedia.org/wiki/K%C3%A4vij%C3%A4seuranta": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/K%C3%A4vij%C3%A4seuranta"
+  },
+  "http://fi.wikipedia.org/wiki/Metatieto": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Metatieto"
+  },
+  "http://fi.wikipedia.org/wiki/Ohjelmakirjasto": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Ohjelmakirjasto"
+  },
+  "http://fi.wikipedia.org/wiki/Ohjelmistokehys": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Ohjelmistokehys"
+  },
+  "http://fi.wikipedia.org/wiki/Ohjelmointi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Ohjelmointi"
+  },
+  "http://fi.wikipedia.org/wiki/Open_source": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Open_source"
+  },
+  "http://fi.wikipedia.org/wiki/PHP": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/PHP"
+  },
+  "http://fi.wikipedia.org/wiki/PNG": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/PNG"
+  },
+  "http://fi.wikipedia.org/wiki/Paikkatieto": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Paikkatieto"
+  },
+  "http://fi.wikipedia.org/wiki/REST": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/REST"
+  },
+  "http://fi.wikipedia.org/wiki/RSS": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/RSS"
+  },
+  "http://fi.wikipedia.org/wiki/Tietokoneohjelma": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Tietokoneohjelma"
+  },
+  "http://fi.wikipedia.org/wiki/URL": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/URL"
+  },
+  "http://fi.wikipedia.org/wiki/Visual_Basic": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Visual_Basic"
+  },
+  "http://fi.wikipedia.org/wiki/WWW-selain": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/WWW-selain"
+  },
+  "http://fi.wikipedia.org/wiki/Wikipedia:Etusivu": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Wikipedia:Etusivu"
+  },
+  "http://fi.wikipedia.org/wiki/Windows_Phone": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Windows_Phone"
+  },
+  "http://fi.wikipedia.org/wiki/Www-selain": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/Www-selain"
+  },
+  "http://fi.wikipedia.org/wiki/XML": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/XML"
+  },
+  "http://fi.wikipedia.org/wiki/XML-skeema": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://fi.wikipedia.org/wiki/XML-skeema"
+  },
+  "http://getbootstrap.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://getbootstrap.com/"
+  },
+  "http://hakku.gtk.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hakku.gtk.fi/"
+  },
+  "http://hakku.gtk.fi/?locale=fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hakku.gtk.fi/?locale=fi"
+  },
+  "http://hibernate.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hibernate.org/"
+  },
+  "http://hklj.kirjastot.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hklj.kirjastot.fi/"
+  },
+  "http://ilmatieteenlaitos.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.ilmatieteenlaitos.fi/"
+  },
+  "http://ilmatieteenlaitos.fi/avoin-data-avattavat-aineistot": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.ilmatieteenlaitos.fi/avoin-data-avattavat-aineistot"
+  },
+  "http://ionsign.fi/fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.ionsign.fi/fi/"
+  },
+  "http://jquery.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://jquery.com/"
+  },
+  "http://jquerymobile.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://jquerymobile.com/"
+  },
+  "http://jqueryui.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://jqueryui.com/"
+  },
+  "http://kartta.hel.fi/avoindata/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://kartta.hel.fi/avoindata/"
+  },
+  "http://koirankakkaroskis.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://koirankakkaroskis.fi/"
+  },
+  "http://leafletjs.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://leafletjs.com/"
+  },
+  "http://lodash.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://lodash.com/"
+  },
+  "http://m.tassa.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://m.tassa.fi/"
+  },
+  "http://modernizr.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://modernizr.com/"
+  },
+  "http://momentjs.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://momentjs.com/"
+  },
+  "http://opencities.net/app_challenge": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://opencities.net/app_challenge"
+  },
+  "http://openlayers.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://openlayers.org/"
+  },
+  "http://openweathermap.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://openweathermap.org/"
+  },
+  "http://openweathermap.org/api": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://openweathermap.org/api"
+  },
+  "http://publicdata.eu/dataset": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://publicdata.eu/dataset/"
+  },
+  "http://redis.io/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://redis.io/"
+  },
+  "http://sca.jiscinvolve.org/wp/allpublications/ipr-publications/": {
+    "action": "remove",
+    "reason": "confirmed_gone",
+    "status": 410
+  },
+  "http://standards.iso.org/ittf/PubliclyAvailableStandards/c051153_ISO_IEC_29110-5-1-2_2011.zip": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://standards.iso.org/ittf/PubliclyAvailableStandards/c051153_ISO_IEC_29110-5-1-2_2011.zip"
+  },
+  "http://standards.iso.org/ittf/PubliclyAvailableStandards/c060389_ISO_IEC_TR_29110-5-1-1_2012%28E%29.zip": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://standards.iso.org/ittf/PubliclyAvailableStandards/c060389_ISO_IEC_TR_29110-5-1-1_2012%28E%29.zip"
+  },
+  "http://standards.iso.org/ittf/PubliclyAvailableStandards/index.html": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://standards.iso.org/ittf/PubliclyAvailableStandards/index.html"
+  },
+  "http://stormwind.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://stormwind.fi/"
+  },
+  "http://stormwind.fi/fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://stormwind.fi/fi/"
+  },
+  "http://sunpromotions.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://sunpromotions.fi/"
+  },
+  "http://sunsaa.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.sunsaa.fi/"
+  },
+  "http://theodi.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://theodi.org/"
+  },
+  "http://tomcat.apache.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://tomcat.apache.org/"
+  },
+  "http://tulospalvelu.vaalit.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://tulospalvelu.vaalit.fi/"
+  },
+  "http://vimeo.com/52262528": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://vimeo.com/52262528"
+  },
+  "http://vrleaks.wordpress.com/2013/12/27/vr-rajoittaa-avoimen-datan-saatavuutta/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://vrleaks.wordpress.com/2013/12/27/vr-rajoittaa-avoimen-datan-saatavuutta/"
+  },
+  "http://wiki.openstreetmap.org/wiki/API": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://wiki.openstreetmap.org/wiki/API"
+  },
+  "http://wiki.openstreetmap.org/wiki/Develop": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://wiki.openstreetmap.org/wiki/Develop"
+  },
+  "http://wiki.openstreetmap.org/wiki/Main_Page": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://wiki.openstreetmap.org/wiki/Main_Page"
+  },
+  "http://wordnet.princeton.edu/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://wordnet.princeton.edu/"
+  },
+  "http://www.appsforeurope.eu/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.appsforeurope.eu/"
+  },
+  "http://www.asos.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.asos.com/"
+  },
+  "http://www.avoinsatakunta.fi/avoinkoulutustyopaja/": {
+    "action": "remove",
+    "reason": "confirmed_missing_archived_link",
+    "status": 404
+  },
+  "http://www.bestbuy.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.bestbuy.com/"
+  },
+  "http://www.biomi.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.biomi.org/"
+  },
+  "http://www.biomi.org/web/eduskunnan_aanestykset/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.biomi.org/web/eduskunnan_aanestykset/"
+  },
+  "http://www.biomi.org/web/ilmanlaaturajapinta/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.biomi.org/web/ilmanlaaturajapinta/"
+  },
+  "http://www.blindsquare.com": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.blindsquare.com/"
+  },
+  "http://www.blindsquare.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.blindsquare.com/"
+  },
+  "http://www.citysdk.eu/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.citysdk.eu/"
+  },
+  "http://www.datavaalit.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://datavaalit.fi/"
+  },
+  "http://www.datavaalit.fi/candidates/social/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://datavaalit.fi/candidates/social/"
+  },
+  "http://www.eduskunta.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.eduskunta.fi/"
+  },
+  "http://www.eduskunta.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.eduskunta.fi/"
+  },
+  "http://www.expedia.com": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.expedia.com/"
+  },
+  "http://www.expedia.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.expedia.com/"
+  },
+  "http://www.forumvirium.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://forumvirium.fi/"
+  },
+  "http://www.forumvirium.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://forumvirium.fi/"
+  },
+  "http://www.foursquare.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://foursquare.com/"
+  },
+  "http://www.gadm.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.gadm.org/"
+  },
+  "http://www.hel.fi/hel2/ksv/julkaisut/esitteet/esite_2011-7.pdf": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.hel.fi/hel2/ksv/julkaisut/esitteet/esite_2011-7.pdf"
+  },
+  "http://www.hri.fi/2vuotta/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hri.fi/2vuotta/"
+  },
+  "http://www.hri.fi/fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hri.fi/fi/"
+  },
+  "http://www.hri.fi/fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://hri.fi/fi/"
+  },
+  "http://www.hs.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.hs.fi/"
+  },
+  "http://www.hsy.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.hsy.fi/"
+  },
+  "http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://ics.uci.edu/~fielding/pubs/dissertation/top.htm"
+  },
+  "http://www.ign.fr/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.ign.fr/"
+  },
+  "http://www.itu.int/en/itunews/Documents/2016-02/2016_ITUNews02-en.pdf": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.itu.int/en/itunews/Documents/2016-02/2016_ITUNews02-en.pdf"
+  },
+  "http://www.jyvaskyla.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.jyvaskyla.fi/"
+  },
+  "http://www.kansanmuisti.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://kansanmuisti.fi/"
+  },
+  "http://www.karttaselain.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.karttaselain.fi/"
+  },
+  "http://www.kartverket.no/en/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.kartverket.no/en"
+  },
+  "http://www.kirjastot.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.kirjastot.fi/"
+  },
+  "http://www.kuopio.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.kuopio.fi:443/"
+  },
+  "http://www.lvm.fi/etusivu": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://lvm.fi/etusivu"
+  },
+  "http://www.maanmittauslaitos.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.maanmittauslaitos.fi/"
+  },
+  "http://www.maanmittauslaitos.fi/aineistot-palvelut/rajapintapalvelut": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.maanmittauslaitos.fi/aineistot-palvelut/rajapintapalvelut"
+  },
+  "http://www.maanmittauslaitos.fi/avoindata": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.maanmittauslaitos.fi/avoindata"
+  },
+  "http://www.maanmittauslaitos.fi/avoindata/aineistoluettelo": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.maanmittauslaitos.fi/avoindata/aineistoluettelo"
+  },
+  "http://www.maanmittauslaitos.fi/digituotteet/laserkeilausaineisto": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.maanmittauslaitos.fi/digituotteet/laserkeilausaineisto"
+  },
+  "http://www.maanmittauslaitos.fi/paikkatietomarkkinat2013": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.maanmittauslaitos.fi/paikkatietomarkkinat2013"
+  },
+  "http://www.mipro.hr/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.mipro.hr/"
+  },
+  "http://www.mipro.hr/MIPRO2022.CE/ELink.aspx": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.mipro.hr/MIPRO2022.CE/ELink.aspx"
+  },
+  "http://www.mipro.hr/MIPRO2022.CTS/ELink.aspx": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.mipro.hr/MIPRO2022.CTS/ELink.aspx"
+  },
+  "http://www.mtk.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.mtk.fi/"
+  },
+  "http://www.mysql.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.mysql.com/"
+  },
+  "http://www.naturalearthdata.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.naturalearthdata.com/"
+  },
+  "http://www.netum.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.netum.fi/"
+  },
+  "http://www.odata.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.odata.org/"
+  },
+  "http://www.opensource.org": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://opensource.org/"
+  },
+  "http://www.openstreetmap.org": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.openstreetmap.org/"
+  },
+  "http://www.openstreetmap.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.openstreetmap.org/"
+  },
+  "http://www.oskari.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.oskari.org/"
+  },
+  "http://www.ouka.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.ouka.fi/"
+  },
+  "http://www.paikkatietoikkuna.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.paikkatietoikkuna.fi/"
+  },
+  "http://www.paikkatietoikkuna.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.paikkatietoikkuna.fi/"
+  },
+  "http://www.pori.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.pori.fi:443/"
+  },
+  "http://www.porispere.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.porispere.fi/"
+  },
+  "http://www.rd-alliance.org": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.rd-alliance.org/"
+  },
+  "http://www.satakuntaevents.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.satakuntaevents.fi/"
+  },
+  "http://www.scientificamerican.com/article/massive-open-online-courses-transform-higher-education-and-science/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.scientificamerican.com/article/massive-open-online-courses-transform-higher-education-and-science/"
+  },
+  "http://www.sitra.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.sitra.fi/"
+  },
+  "http://www.spatineo.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://spatineo.com/"
+  },
+  "http://www.suomenpankki.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.suomenpankki.fi/"
+  },
+  "http://www.sytyke.org/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.sytyke.org/"
+  },
+  "http://www.taksiliitto.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.taksiliitto.fi/"
+  },
+  "http://www.tassa.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.tassa.fi/"
+  },
+  "http://www.tesco.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.tesco.com/"
+  },
+  "http://www.theguardian.com/uk": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.theguardian.com/uk"
+  },
+  "http://www.ucpori.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://ucpori.fi/"
+  },
+  "http://www.ucpori.fi/uutiset/uudet-verkko-opiskelua-tukevat-ratkaisut-porin-yliopistokeskuksessa": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://ucpori.fi/uutiset/uudet-verkko-opiskelua-tukevat-ratkaisut-porin-yliopistokeskuksessa"
+  },
+  "http://www.valtiokonttori.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.valtiokonttori.fi/"
+  },
+  "http://www.veristech.com/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.veristech.com/"
+  },
+  "http://www.verkkodemokratia.fi": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://verkkodemokratia.fi/"
+  },
+  "http://www.verkkodemokratia.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://verkkodemokratia.fi/"
+  },
+  "http://www.veronmaksajat.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.veronmaksajat.fi/"
+  },
+  "http://www.w3.org/XML/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.w3.org/XML/"
+  },
+  "http://www.web2rights.org.uk/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://www.web2rights.org.uk/"
+  },
+  "http://ykl.kirjastot.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://ykl.kirjastot.fi/"
+  },
+  "http://yle.fi/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://yle.fi/"
+  },
+  "http://yle.fi/elavaarkisto/": {
+    "action": "replace",
+    "reason": "verified_same_path_https",
+    "status": 200,
+    "target": "https://yle.fi/elavaarkisto"
+  },
+  "https://messis.fi/e/?scope=12-months&town=Pori": {
+    "action": "remove",
+    "reason": "retired_calendar_embed",
+    "status": 200
+  },
+  "https://www.avoinsatakunta.fi/2014/04/23/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/2014/04/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/2014/05/20/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/2014/05/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/2014/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/2014/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/author/peksi/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/author/tmakinen/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/category/avaras/page/2/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/category/avaras/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/category/data/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/category/muuta/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/page/11/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/page/11/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.avoinsatakunta.fi/perusjoukko-kotimaisia-datakatalogeja/www.cert.fi": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://kyberturvallisuuskeskus.fi/fi/toimintamme/cert"
+  },
+  "https://www.avoinsatakunta.fi/sisalto-a4fr/?page_id=989": {
+    "action": "local",
+    "reason": "verified_local_publication",
+    "status": 404,
+    "target": "wp-content/uploads/2014/07/Liitteet1.pdf"
+  },
+  "https://www.avoinsatakunta.fi/tutkimusjulkaisu-mipro2014-konferenssiin/www.tut.fi/pori": {
+    "action": "replace",
+    "reason": "confirmed_organization_url",
+    "status": 404,
+    "target": "https://www.tuni.fi/fi/tau/tampereen-yliopisto-porissa"
+  },
+  "https://www.webropolsurveys.com/S/0E1C13184C206685.par": {
+    "action": "iframe_link",
+    "label": "Arkistoitu Webropol-kysely (vaatii kirjautumisen)",
+    "reason": "survey_requires_login",
+    "status": 200,
+    "target": "https://www.webropolsurveys.com/S/0E1C13184C206685.par"
+  }
+}
