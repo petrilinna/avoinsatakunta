@@ -28,9 +28,9 @@ Kaikki 175 paikallista PDF-tiedostoa ja molemmat MP4-videot säilyvät. Ainoa mu
 
 Tiedostojen sisältövertailussa löytyi seitsemän identtistä ryhmää. Niiden ylimääräiset kopiot vastaavat noin 135 kt:ta. Tiedostopolut säilytettiin yhteensopivuuden vuoksi. [Aineistotarkastus](asset_audit.json)
 
-Neljä vanhoilla HTTP-osoitteilla olevaa kuvatiedostoa jäi ulkoisiksi. Elinarin MOOC-kuva, SAMKin vanhan aineiston logo ja Tampereen yliopiston elearnspace-kuva vastasivat 404. Työelämä 2020 -logo vastasi 403. Vastaavien alkuperäiskuvien sijainti on varmistettava, jotta historiallisten tunnusten tilalle voidaan palauttaa oikeat kuvat. Arkistoidun lomakkeen Open Sans -fonttipalvelu vastasi yhdessä tarkistuksessa 503. Tavanomaisissa sivunäkymissä käytetään paikallisia teemafontteja.
+Neljä vanhoilla HTTP-osoitteilla olevaa kuvatiedostoa jäi ulkoisiksi. Elinarin MOOC-kuva, SAMKin vanhan aineiston logo ja Tampereen yliopiston elearnspace-kuva vastasivat 404. Työelämä 2020 -logo vastasi 403. Vastaavien alkuperäiskuvien sijainti on varmistettava, jotta historiallisten tunnusten tilalle voidaan palauttaa oikeat kuvat. Arkistoidun lomakkeen Open Sans -fonttipalvelu vastasi uusintatarkistuksessa 200. Tavanomaisissa sivunäkymissä käytetään paikallisia teemafontteja.
 
-CSV jättää epävarmat ulkoiset kohteet manuaaliseen tarkastukseen. Tähän kuuluvat muun muassa 404:t, joille muuttohistoriaa ei vahvistettu, palvelin- ja välityspalvelinvirheet, aikakatkaisut, kirjautumisohjaukset sekä tilanteet, joissa vanha osoite palautti vain etusivun. Nämä vastaukset eivät yksin vahvista kohteen pysyvää poistumista. [Manuaalisen tarkastuksen rivit](link_audit.csv)
+Yhteyskatkon jälkeen tarkastettiin uudelleen 312 osoitetta, joista 267 vastasi HTTP 200. CSV merkitsee 640 eri osoitteen ja viitetyypin yhdistelmää manuaaliseen tarkastukseen. Tähän kuuluvat muun muassa 404:t, joille muuttohistoriaa ei vahvistettu, palvelin- ja välityspalvelinvirheet, aikakatkaisut, kirjautumisohjaukset sekä tilanteet, joissa vanha osoite palautti vain etusivun. Nämä vastaukset eivät yksin vahvista kohteen pysyvää poistumista. [Manuaalisen tarkastuksen rivit](link_audit.csv)
 
 ## WordPressistä siivottu tekniikka
 
