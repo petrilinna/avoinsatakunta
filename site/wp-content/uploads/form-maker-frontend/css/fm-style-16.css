@@ -59,7 +59,7 @@ a.ui-slider-handle {
 }.fm-form-container.fm-theme16 .fm-form 
 @font-face {
 	font-family: ArTarumianHandes;
-	src: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/css/HANDES.ttf");
+	src: url("data:,");
 }.fm-form-container.fm-theme16 .fm-form 
 .wdform_grading {
 	padding: 3px 0px;
@@ -203,7 +203,7 @@ ui-state-hover {
 .sel-selected .sel-arraw {
 	height: 20px;
 	width: 22px;
-	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/01.png") 50% 50% no-repeat;
+	background: url("data:,") 50% 50% no-repeat;
 	position: absolute;
 	top: 0px;
 	right: 0px;
@@ -311,7 +311,7 @@ select {
 .file-picker {
 	width: 45px;
 	height: 44px;
-	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/upload.png");
+	background: url("data:,");
 	display: inline-block;
 }.fm-form-container.fm-theme16 .fm-form 
 div.wdform-page-button {
@@ -401,7 +401,7 @@ box-shadow: 0px 0px 5px 0px rgb(221, 221, 221) inset;
 .wdform_section_break2 {
 	margin: 16px 10px 16px 0px;
 	display: inline-block;
-	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/02/bg.png") no-repeat;
+	background: url("data:,") no-repeat;
 	text-align: left;
 	border-radius: 0px;
 	width: 300px;
@@ -496,7 +496,7 @@ textarea:focus {
 	position: absolute;
 	width: 16px;
 	height: 13px;
-	background: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/02/checkbox.png");
+	background: url("data:,");
 	border-radius: 0px;
 	top: -3px;
 	left: 2px;
@@ -524,7 +524,7 @@ textarea:focus {
 .wdform-calendar-button, .fm-form-container.fm-theme16 .fm-form
 .wdform-calendar-button:hover {
   display:inline-block;
-	background: transparent url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/04/date.png") no-repeat left 50% !important;
+	background: transparent url("data:,") no-repeat left 50% !important;
 	border: 0px;
 	color: transparent;
 	width: 20px;
@@ -665,7 +665,7 @@ textarea {
 	padding: 0px;
 	vertical-align: middle;
 	cursor: pointer;
-	background-image: url("https://www.avoinsatakunta.fi/wp-content/uploads/form-maker-frontend/css/[SITE_ROOT]/images/refresh_black.png");
+	background-image: url("data:,");
 }.fm-form-container.fm-theme16 .fm-form 
 .captcha_input {
 	height: 20px;

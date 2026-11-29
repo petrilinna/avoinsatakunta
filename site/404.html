@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="fi">
+<head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sivua ei löytynyt | Avoin Satakunta</title>
+</head>
+<body>
 <main>
 <h1>Sivua ei löytynyt</h1>
-<p><a id="home" href="/">Avoin Satakunta – etusivu</a></p>
+<p><a id="home" href="https://petrilinna.github.io/avoinsatakunta/">Avoin Satakunta – etusivu</a></p>
 </main>
 <script>
 const siteRoot = location.hostname.endsWith(".github.io") && location.pathname.startsWith("/avoinsatakunta/")
@@ -17,4 +21,5 @@ router.dataset.root = siteRoot;
 router.dataset.notFound = "true";
 document.head.append(router);
 </script>
+</body>
 </html>

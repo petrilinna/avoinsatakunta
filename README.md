@@ -42,3 +42,20 @@ Julkaistava puu pysäytetään 1 000 000 000 tavun kohdalla. GitHub varoittaa yl
 2. Valitse repositoriossa **Settings → Pages → Build and deployment → Source → GitHub Actions**. Yksityinen lähderepo vaatii Pagesia tukevan GitHub-tilauksen. Julkaisun näkyvyys määräytyy GitHub Pagesin asetuksista.
 3. Avaa **Actions → Tarkista ja julkaise GitHub Pages → Run workflow**, valitse oletushaara ja ota käyttöön `publish`. PR:n ja pushin yhteydessä Actions tekee tarkistuksen. Julkaisu ajetaan erikseen.
 4. Projektiosoite on `https://petrilinna.github.io/avoinsatakunta/`. Verkkotunnuksen siirrossa määritä oma verkkotunnus Pages-asetuksissa ja koordinoi DNS-muutos erikseen. [Oman verkkotunnuksen GitHub-ohje](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)
+
+## Staattisen sivuston ylläpito
+
+Tavallisessa ylläpidossa muokataan tiedostoja hakemistossa `site/`. Uusi sivu tai hankesivu lisätään omaan hakemistoonsa muodossa `site/uusi-hanke/index.html`. Käytä mallina lähintä olemassa olevaa hankesivua. Säilytä suhteelliset linkit ja tarkista otsikko sekä metakuvaus. Valikko on tällä hetkellä kopioituna sivujen HTML:ään. Valikkotason muutos tehdään sivuille yhtenäisesti. Lisää hakutulos tarvittaessa tiedostoon `site/_haku/index.json` käyttämällä muiden tietueiden kenttiä ja hakusivulta suhteellista osoitetta.
+
+Teeman CSS, JavaScript, fontit ja kuvat ovat hakemistossa `site/assets/twentythirteen/`. Tutkimusjulkaisujen ja aineistojen vanhat `wp-content/uploads/`-osoitteet toimivat edelleen. Käytä olemassa olevia osoitteita, kun viittaat vanhaan aineistoon.
+
+Jos peili rakennetaan uudelleen julkisesta WordPressistä, aja sen jälkeen ylläpitokorjaukset. Sama komento lisää canonical-osoitteet ja luo sivukartan uudestaan. Valitse `--base` julkaisupaikan mukaan. Käytä omaa verkkotunnusta vasta, kun se on otettu käyttöön Pagesissa. Projektisivuston mukana julkaistava robots.txt on projektipolussa. Hakurobotit lukevat robots.txt-tiedoston verkkotunnuksen juuresta.
+
+```sh
+python tools/maintain_site.py --base https://petrilinna.github.io/avoinsatakunta/
+python scripts/check_site.py site --report /tmp/avoin-satakunta-local.json
+python tools/check_assets.py
+python tools/check_links.py --external
+```
+
+Linkkitarkistus tekee verkkopyyntöjä vain valinnalla `--external`. Tulos välimuistitetaan, ja samalle palvelimelle tehdään pyyntöjä yksitellen. Uutta verkkotarkistusta varten käytä valintaa `--cache-days 0`. Raportin `manual_review=yes` tarkoittaa, että kohde vaatii selaintarkistuksen tai uuden osoitteen etsimisen. Tarkastus ei muuta linkkejä. Tarkistetut linkkipäätökset ovat tiedostossa `tools/link_decisions.json`. [Tekninen tarkastus](reports/link_audit.md)
